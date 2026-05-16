@@ -1,0 +1,5 @@
+signal,segment,status,finding,risk
+"Finance BI","Power BI","Fresh","Lineage missing","High"
+"Ops reports","Power BI","Fresh","Access review","Medium"
+"Legacy Cognos","Migration","Stale","Modernization","High"
+"Governance hub","Admin","Fresh","No issue","Low"

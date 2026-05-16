@@ -2,7 +2,7 @@
 
 - Project: Power BI Governance Control Center
 - GitHub: https://github.com/Saurav-Kanegaonkar/Power-BI-Governance-Control-Center
-- Status: artifact ready
+- Status: pushed
 - Resume Link Ready: Yes
 
 ## What Exists
